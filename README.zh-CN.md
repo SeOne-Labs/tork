@@ -12,6 +12,7 @@
   <a href="https://github.com/SeOne-Labs/tork/releases/latest"><img src="https://img.shields.io/github/v/release/SeOne-Labs/tork?label=release&color=3B82F6&style=flat" alt="最新版本" /></a>
   <a href="https://github.com/SeOne-Labs/tork/releases"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555555?style=flat" alt="支持平台" /></a>
   <a href="https://github.com/SeOne-Labs/tork/stargazers"><img src="https://img.shields.io/github/stars/SeOne-Labs/tork?style=flat" alt="GitHub stars" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Freeware%20%7C%20Proprietary-555555?style=flat" alt="License" /></a>
   <a href="https://buymeacoffee.com/xseone"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=000000&style=flat" alt="Buy Me a Coffee" /></a>
 </p>
 
@@ -161,6 +162,10 @@ sha256sum Tork_1.0.1_*
 
 - **全球（银行卡 / PayPal）：** [buymeacoffee.com/xseone](https://buymeacoffee.com/xseone)
 - **印尼（QRIS / 电子钱包）：** [saweria.co/xseone](https://saweria.co/xseone)
+
+## 许可证
+
+Tork 由 SeOne Labs 以 **免费专有软件（Freeware / Proprietary）** 形式发布，可免费用于个人与商业用途。源代码为私有，未经许可不得重新分发、重新打包或逆向工程。完整条款请见 [LICENSE](LICENSE)。
 
 ## 说明
 

@@ -12,6 +12,7 @@
   <a href="https://github.com/SeOne-Labs/tork/releases/latest"><img src="https://img.shields.io/github/v/release/SeOne-Labs/tork?label=release&color=3B82F6&style=flat" alt="Latest Release" /></a>
   <a href="https://github.com/SeOne-Labs/tork/releases"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555555?style=flat" alt="Supported Platforms" /></a>
   <a href="https://github.com/SeOne-Labs/tork/stargazers"><img src="https://img.shields.io/github/stars/SeOne-Labs/tork?style=flat" alt="GitHub stars" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Freeware%20%7C%20Proprietary-555555?style=flat" alt="License" /></a>
   <a href="https://buymeacoffee.com/xseone"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=000000&style=flat" alt="Buy Me a Coffee" /></a>
 </p>
 
@@ -161,6 +162,10 @@ If Tork helps your daily Git workflow, you can support ongoing development and c
 
 - **Global (Card / PayPal):** [buymeacoffee.com/xseone](https://buymeacoffee.com/xseone)
 - **Indonesia (QRIS / E-Wallet):** [saweria.co/xseone](https://saweria.co/xseone)
+
+## License
+
+Tork is distributed as **Freeware (Proprietary)** by SeOne Labs. Free for personal and commercial use; source code is private and may not be redistributed, repackaged, or reverse engineered. See [LICENSE](LICENSE) for full terms.
 
 ## Notes
 

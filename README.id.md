@@ -12,6 +12,7 @@
   <a href="https://github.com/SeOne-Labs/tork/releases/latest"><img src="https://img.shields.io/github/v/release/SeOne-Labs/tork?label=release&color=3B82F6&style=flat" alt="Rilis Terbaru" /></a>
   <a href="https://github.com/SeOne-Labs/tork/releases"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555555?style=flat" alt="Platform" /></a>
   <a href="https://github.com/SeOne-Labs/tork/stargazers"><img src="https://img.shields.io/github/stars/SeOne-Labs/tork?style=flat" alt="GitHub stars" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Freeware%20%7C%20Proprietary-555555?style=flat" alt="Lisensi" /></a>
   <a href="https://buymeacoffee.com/xseone"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=000000&style=flat" alt="Buy Me a Coffee" /></a>
 </p>
 
@@ -161,6 +162,10 @@ Jika Tork membantu alur kerja Git harianmu, kamu bisa mendukung pengembangan dan
 
 - **Global (Kartu / PayPal):** [buymeacoffee.com/xseone](https://buymeacoffee.com/xseone)
 - **Indonesia (QRIS / E-Wallet):** [saweria.co/xseone](https://saweria.co/xseone)
+
+## Lisensi
+
+Tork didistribusikan sebagai **Freeware (Proprietary)** oleh SeOne Labs. Gratis untuk penggunaan pribadi maupun komersial; source code bersifat privat dan installer tidak boleh didistribusikan ulang, dikemas ulang, atau di-*reverse engineer* tanpa izin. Lihat [LICENSE](LICENSE) untuk ketentuan lengkap.
 
 ## Catatan
 

@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/SeOne-Labs/tork/releases/latest"><img src="https://img.shields.io/github/v/release/SeOne-Labs/tork?label=release&color=3B82F6&style=flat" alt="最新版本" /></a>
+  <a href="https://github.com/SeOne-Labs/tork/releases"><img src="https://img.shields.io/github/downloads/SeOne-Labs/tork/total?label=downloads&color=00EBC4&style=flat" alt="总下载量" /></a>
   <a href="https://github.com/SeOne-Labs/tork/releases"><img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555555?style=flat" alt="支持平台" /></a>
   <a href="https://github.com/SeOne-Labs/tork/stargazers"><img src="https://img.shields.io/github/stars/SeOne-Labs/tork?style=flat" alt="GitHub stars" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Freeware%20%7C%20Proprietary-555555?style=flat" alt="License" /></a>

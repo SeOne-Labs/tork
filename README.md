@@ -52,12 +52,15 @@
 
 Official installers are published under [GitHub Releases](https://github.com/SeOne-Labs/tork/releases/latest).
 
-| Platform | Architecture | Format | Status |
-| --- | --- | --- | --- |
-| **Windows** | x64 | `Tork_1.0.1_x64-setup.exe` (NSIS), `.msi` | Building / Available in Releases |
-| **macOS** | Apple Silicon (`aarch64`) | `.dmg` | Building via CI |
-| **macOS** | Intel (`x86_64`) | `.dmg` | Building via CI |
-| **Linux** | x64 | `.AppImage`, `.deb`, `.rpm` | Building via CI |
+| Platform | Architecture | Format | File | Status |
+| --- | --- | --- | --- | --- |
+| **Windows** | x64 | NSIS Setup | `Tork_1.0.1_x64-setup.exe` | Available |
+| **Windows** | x64 | MSI | `Tork_1.0.1_x64_en-US.msi` | Available |
+| **macOS** | Apple Silicon (`aarch64`) | DMG | `Tork_1.0.1_aarch64.dmg` | Available |
+| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.1_x64.dmg` | Building via CI |
+| **Linux** | x64 | AppImage | `Tork_1.0.1_amd64.AppImage` | Available |
+| **Linux** | x64 | Debian/Ubuntu | `Tork_1.0.1_amd64.deb` | Available |
+| **Linux** | x64 | Fedora/RHEL | `Tork-1.0.1-1.x86_64.rpm` | Available |
 
 > **Note:** Current installers are unsigned. On Windows, SmartScreen may prompt on first launch. Verify checksums before installing.
 

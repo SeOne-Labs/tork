@@ -147,15 +147,20 @@ sha256sum Tork_1.0.1_*
 
 ## Support Tork
 
-If Tork helps your daily Git workflow, you can support ongoing development:
+If Tork helps your daily Git workflow, you can support ongoing development and code-signing certificates:
 
 <p>
   <a href="https://www.buymeacoffee.com/xseone">
     <img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=xseone&button_colour=FFDD00&font_colour=000000&font_family=Inter&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" height="40" />
   </a>
+  &nbsp;
+  <a href="https://saweria.co/xseone">
+    <img src="https://img.shields.io/badge/Saweria-QRIS%20%2F%20IDR-FAAD14?style=for-the-badge&labelColor=18181B" alt="Support via Saweria" height="40" />
+  </a>
 </p>
 
-Or visit [buymeacoffee.com/xseone](https://buymeacoffee.com/xseone).
+- **Global (Card / PayPal):** [buymeacoffee.com/xseone](https://buymeacoffee.com/xseone)
+- **Indonesia (QRIS / E-Wallet):** [saweria.co/xseone](https://saweria.co/xseone)
 
 ## Notes
 

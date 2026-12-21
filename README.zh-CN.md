@@ -147,15 +147,20 @@ sha256sum Tork_1.0.1_*
 
 ## 支持 Tork
 
-如果 Tork 提升了你的日常 Git 效率，欢迎支持后续开发：
+如果 Tork 提升了你的日常 Git 效率，欢迎支持后续开发与代码签名证书：
 
 <p>
   <a href="https://www.buymeacoffee.com/xseone">
     <img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=%E2%98%95&slug=xseone&button_colour=FFDD00&font_colour=000000&font_family=Inter&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" height="40" />
   </a>
+  &nbsp;
+  <a href="https://saweria.co/xseone">
+    <img src="https://img.shields.io/badge/Saweria-QRIS%20%2F%20IDR-FAAD14?style=for-the-badge&labelColor=18181B" alt="Support via Saweria" height="40" />
+  </a>
 </p>
 
-或访问 [buymeacoffee.com/xseone](https://buymeacoffee.com/xseone)。
+- **全球（银行卡 / PayPal）：** [buymeacoffee.com/xseone](https://buymeacoffee.com/xseone)
+- **印尼（QRIS / 电子钱包）：** [saweria.co/xseone](https://saweria.co/xseone)
 
 ## 说明
 

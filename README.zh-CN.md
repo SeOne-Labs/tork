@@ -57,7 +57,7 @@
 | **Windows** | x64 | NSIS Setup | `Tork_1.0.1_x64-setup.exe` | 已提供 |
 | **Windows** | x64 | MSI | `Tork_1.0.1_x64_en-US.msi` | 已提供 |
 | **macOS** | Apple Silicon (`aarch64`) | DMG | `Tork_1.0.1_aarch64.dmg` | 已提供 |
-| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.1_x64.dmg` | 通过 CI 构建 |
+| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.1_x64.dmg` | 已提供 |
 | **Linux** | x64 | AppImage | `Tork_1.0.1_amd64.AppImage` | 已提供 |
 | **Linux** | x64 | Debian/Ubuntu | `Tork_1.0.1_amd64.deb` | 已提供 |
 | **Linux** | x64 | Fedora/RHEL | `Tork-1.0.1-1.x86_64.rpm` | 已提供 |

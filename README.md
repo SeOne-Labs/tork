@@ -57,7 +57,7 @@ Official installers are published under [GitHub Releases](https://github.com/SeO
 | **Windows** | x64 | NSIS Setup | `Tork_1.0.1_x64-setup.exe` | Available |
 | **Windows** | x64 | MSI | `Tork_1.0.1_x64_en-US.msi` | Available |
 | **macOS** | Apple Silicon (`aarch64`) | DMG | `Tork_1.0.1_aarch64.dmg` | Available |
-| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.1_x64.dmg` | Building via CI |
+| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.1_x64.dmg` | Available |
 | **Linux** | x64 | AppImage | `Tork_1.0.1_amd64.AppImage` | Available |
 | **Linux** | x64 | Debian/Ubuntu | `Tork_1.0.1_amd64.deb` | Available |
 | **Linux** | x64 | Fedora/RHEL | `Tork-1.0.1-1.x86_64.rpm` | Available |

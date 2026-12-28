@@ -56,13 +56,13 @@ Official installers are published under [GitHub Releases](https://github.com/SeO
 
 | Platform | Architecture | Format | File | Status |
 | --- | --- | --- | --- | --- |
-| **Windows** | x64 | NSIS Setup | `Tork_1.0.1_x64-setup.exe` | Available |
-| **Windows** | x64 | MSI | `Tork_1.0.1_x64_en-US.msi` | Available |
-| **macOS** | Apple Silicon (`aarch64`) | DMG | `Tork_1.0.1_aarch64.dmg` | Available |
-| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.1_x64.dmg` | Available |
-| **Linux** | x64 | AppImage | `Tork_1.0.1_amd64.AppImage` | Available |
-| **Linux** | x64 | Debian/Ubuntu | `Tork_1.0.1_amd64.deb` | Available |
-| **Linux** | x64 | Fedora/RHEL | `Tork-1.0.1-1.x86_64.rpm` | Available |
+| **Windows** | x64 | NSIS Setup | `Tork_1.0.2_x64-setup.exe` | Available |
+| **Windows** | x64 | MSI | `Tork_1.0.2_x64_en-US.msi` | Available |
+| **macOS** | Apple Silicon (`aarch64`) | DMG | `Tork_1.0.2_aarch64.dmg` | Available |
+| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.2_x64.dmg` | Available |
+| **Linux** | x64 | AppImage | `Tork_1.0.2_amd64.AppImage` | Available |
+| **Linux** | x64 | Debian/Ubuntu | `Tork_1.0.2_amd64.deb` | Available |
+| **Linux** | x64 | Fedora/RHEL | `Tork-1.0.2-1.x86_64.rpm` | Available |
 
 > **Note:** Current installers are unsigned. On Windows, SmartScreen may prompt on first launch. Verify checksums before installing.
 
@@ -127,17 +127,17 @@ Compare the installer checksum against the release notes or `SHA256SUMS.txt`.
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Tork_1.0.1_x64-setup.exe
+Get-FileHash -Algorithm SHA256 .\Tork_1.0.2_x64-setup.exe
 ```
 
 **macOS:**
 ```sh
-shasum -a 256 Tork_1.0.1_*.dmg
+shasum -a 256 Tork_1.0.2_*.dmg
 ```
 
 **Linux:**
 ```sh
-sha256sum Tork_1.0.1_*
+sha256sum Tork_1.0.2_*
 ```
 
 ## Documentation

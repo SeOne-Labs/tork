@@ -56,15 +56,19 @@ Installer resmi dipublikasikan melalui [GitHub Releases](https://github.com/SeOn
 
 | Platform | Arsitektur | Format | File | Status |
 | --- | --- | --- | --- | --- |
-| **Windows** | x64 | NSIS Setup | `Tork_1.0.2_x64-setup.exe` | Tersedia |
-| **Windows** | x64 | MSI | `Tork_1.0.2_x64_en-US.msi` | Tersedia |
-| **macOS** | Apple Silicon (`aarch64`) | DMG | `Tork_1.0.2_aarch64.dmg` | Tersedia |
-| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.2_x64.dmg` | Tersedia |
-| **Linux** | x64 | AppImage | `Tork_1.0.2_amd64.AppImage` | Tersedia |
-| **Linux** | x64 | Debian/Ubuntu | `Tork_1.0.2_amd64.deb` | Tersedia |
-| **Linux** | x64 | Fedora/RHEL | `Tork-1.0.2-1.x86_64.rpm` | Tersedia |
+| **Windows** | x64 | NSIS Setup | `Tork_1.0.3_x64-setup.exe` | Tersedia |
+| **Windows** | x64 | MSI | `Tork_1.0.3_x64_en-US.msi` | Tersedia |
+| **macOS** | Apple Silicon (`aarch64`) | DMG | `Tork_1.0.3_aarch64.dmg` | Tersedia |
+| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.3_x64.dmg` | Tersedia |
+| **Linux** | x64 | AppImage | `Tork_1.0.3_amd64.AppImage` | Tersedia |
+| **Linux** | x64 | Debian/Ubuntu | `Tork_1.0.3_amd64.deb` | Tersedia |
+| **Linux** | x64 | Fedora/RHEL | `Tork-1.0.3-1.x86_64.rpm` | Tersedia |
 
 > **Catatan:** Installer saat ini belum ditandatangani (*unsigned*). Di Windows, SmartScreen mungkin menampilkan peringatan saat pertama kali dijalankan. Selalu verifikasi checksum sebelum menginstal.
+
+## Pembaruan otomatis
+
+Di Windows, macOS, dan Linux AppImage, Tork memeriksa pembaruan bertanda tangan saat dibuka dan setiap enam jam. Unduhan berjalan di latar belakang. Simpan pekerjaan sebelum menyetujui instalasi dan mulai ulang. Fitur ini aktif secara bawaan untuk instalasi baru. Pengaturan lama tetap berlaku. Aktifkan pemeriksaan otomatis di Pengaturan jika sebelumnya nonaktif. Untuk DEB dan RPM, pasang paket terbaru secara manual.
 
 ## Kebutuhan Sistem
 
@@ -127,17 +131,17 @@ Bandingkan checksum file dengan nilai SHA-256 pada catatan rilis atau `SHA256SUM
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Tork_1.0.2_x64-setup.exe
+Get-FileHash -Algorithm SHA256 .\Tork_1.0.3_x64-setup.exe
 ```
 
 **macOS:**
 ```sh
-shasum -a 256 Tork_1.0.2_*.dmg
+shasum -a 256 Tork_1.0.3_*.dmg
 ```
 
 **Linux:**
 ```sh
-sha256sum Tork_1.0.2_*
+sha256sum Tork_1.0.3_*
 ```
 
 ## Dokumentasi

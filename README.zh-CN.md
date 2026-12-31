@@ -56,15 +56,19 @@
 
 | 平台 | 架构 | 格式 | 文件 | 状态 |
 | --- | --- | --- | --- | --- |
-| **Windows** | x64 | NSIS Setup | `Tork_1.0.2_x64-setup.exe` | 已提供 |
-| **Windows** | x64 | MSI | `Tork_1.0.2_x64_en-US.msi` | 已提供 |
-| **macOS** | Apple Silicon (`aarch64`) | DMG | `Tork_1.0.2_aarch64.dmg` | 已提供 |
-| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.2_x64.dmg` | 已提供 |
-| **Linux** | x64 | AppImage | `Tork_1.0.2_amd64.AppImage` | 已提供 |
-| **Linux** | x64 | Debian/Ubuntu | `Tork_1.0.2_amd64.deb` | 已提供 |
-| **Linux** | x64 | Fedora/RHEL | `Tork-1.0.2-1.x86_64.rpm` | 已提供 |
+| **Windows** | x64 | NSIS Setup | `Tork_1.0.3_x64-setup.exe` | 已提供 |
+| **Windows** | x64 | MSI | `Tork_1.0.3_x64_en-US.msi` | 已提供 |
+| **macOS** | Apple Silicon (`aarch64`) | DMG | `Tork_1.0.3_aarch64.dmg` | 已提供 |
+| **macOS** | Intel (`x86_64`) | DMG | `Tork_1.0.3_x64.dmg` | 已提供 |
+| **Linux** | x64 | AppImage | `Tork_1.0.3_amd64.AppImage` | 已提供 |
+| **Linux** | x64 | Debian/Ubuntu | `Tork_1.0.3_amd64.deb` | 已提供 |
+| **Linux** | x64 | Fedora/RHEL | `Tork-1.0.3-1.x86_64.rpm` | 已提供 |
 
 > **提示：** 当前安装包暂未进行代码签名。在 Windows 上首次启动时可能会出现 SmartScreen 提示。安装前请核对 SHA-256 校验和。
+
+## 自动更新
+
+在 Windows、macOS 和 Linux AppImage 上，Tork 启动时及每六小时检查一次已签名的更新并在后台下载。请先保存工作，再确认安装并重启。全新安装默认开启此功能，升级时保留原有设置。若之前已关闭，请在设置中启用自动检查。DEB 和 RPM 用户请手动安装最新软件包。
 
 ## 系统要求
 
@@ -127,17 +131,17 @@
 
 **Windows (PowerShell):**
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Tork_1.0.2_x64-setup.exe
+Get-FileHash -Algorithm SHA256 .\Tork_1.0.3_x64-setup.exe
 ```
 
 **macOS:**
 ```sh
-shasum -a 256 Tork_1.0.2_*.dmg
+shasum -a 256 Tork_1.0.3_*.dmg
 ```
 
 **Linux:**
 ```sh
-sha256sum Tork_1.0.2_*
+sha256sum Tork_1.0.3_*
 ```
 
 ## 文档
